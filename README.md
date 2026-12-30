@@ -1,6 +1,6 @@
 # AMIGA PCB Explorer
 
-An interactive viewer for Commodore Amiga mainboards that runs offline in your browser.
+An interactive viewer for Commodore Amiga mainboards and expansion cards that runs offline in your browser.
 Explore copper layers, parts, pins and nets, look up pinouts and trace signals across the board.
 
 ## Getting started
@@ -19,16 +19,62 @@ The interface is available in English and German. See the user guide in [English
 
 ## Boards
 
+40 boards, from production boards to pre-production boards and prototypes that never went on sale.
+
+### Mainboards and modules
+
+| Model | Revision | Date | Status | File |
+|---|---|---|---|---|
+| Amiga 500 | Rev. 6A (“Rock Lobster”) | 9/1988 | Production | `a500_rev-6a.html` |
+| Amiga 500+ | Rev. 8A (“Rock Lobster”) | 6/1991 | Production | `a500_rev-8a.html` |
+| Amiga 600 | Rev. 1.5 (“June Bug”) | 2/1992 | Production | `a600_rev-1.5.html` |
+| Amiga 600 | Rev. 2D (“June Bug”) | 9/1992 | Production | `a600_rev-2d.html` |
+| Amiga 1200 | Rev. 1D.1 (“Channel Z”) | 10/1992 | Production | `a1200_rev-1d1.html` |
+| Amiga 1200 | Rev. 2B (“Channel Z”) | 5/1993 | Production | `a1200_rev-2b.html` |
+| Amiga 2000 (B2000-CR) | Rev. 6 | 8/1988 | Production | `a2000_rev-6.html` |
+| Amiga 3000 | Rev. 6.1 | 2/1990 | Production | `a3000_rev-6.1.html` |
+| Amiga 3000 | Rev. 9 | 1990 | Production | `a3000_rev-9.html` |
+| A3000 Daughterboard | Rev. 7 | 5/1990 | Production | `a3000db_rev-7.html` |
+| A3000 Daughterboard | Rev. 8 | 1/1991 | Unreleased | `a3000db_rev-8.html` |
+| Amiga 3000T | Rev. 6 | 1/1991 | Pre-production | `a3000t_rev-6.html` |
+| Amiga 3000T | Rev. 6.1 | 1/1991 | Production | `a3000t_rev-6.1.html` |
+| Amiga 4000 | Rev. 2 | 8/1992 | Pre-production | `a4000_rev-2.html` |
+| Amiga 4000 | Rev. B | 9/1992 | Production | `a4000_rev-b.html` |
+| Amiga 4000 (CR) | Rev. D | 12/1993 | Production | `a4000_rev-d.html` |
+| Amiga 4000 Daughterboard | Rev. B | 9/1992 | Production | `a4000db_rev-b.html` |
+| Amiga 4000T | Rev. 4 | 1/1994 | Production | `a4000t_rev-4.html` |
+| Amiga 4000T AV Module | Rev. 4 | 1/1994 | Production | `a4000tav_rev-4.html` |
+| Amiga 4000T Disk Module | Rev. 1 | 1/1994 | Production | `a4000tdisk_rev-1.html` |
+| Amiga 4000T Ports Module | Rev. 1 | 1/1994 | Production | `a4000tports_rev-1.html` |
+| Amiga CD32 | Rev. 3 (“Spellbound”) | 5/1993 | Production | `cd32_rev-3.html` |
+| Amiga CD32 | Rev. 4.1 (“Spellbound”) | 9/1993 | Production | `cd32_rev-4.html` |
+| Amiga CD32 FMV Module | Rev. 4 | 1/1994 | Production | `fmv_rev-4.html` |
+
+### Prototypes
+
 | Model | Revision | Date | File |
 |---|---|---|---|
-| Amiga 500+ | Rev. 8A (“Rock Lobster”) | 6/1991 | `a500_rev-8a.html` |
-| Amiga 1200 | Rev. 1D.1 (“Channel Z”) | 10/1992 | `a1200_rev-1d1.html` |
-| Amiga 1200 | Rev. 2B (“Channel Z”) | 5/1993 | `a1200_rev-2b.html` |
-| Amiga 4000 | Rev. B | 9/1992 | `a4000_rev-b.html` |
-| Amiga 4000 (CR) | Rev. D | 12/1993 | `a4000_rev-d.html` |
-| Amiga 4000T | Rev. 4 | 1/1994 | `a4000t_rev-4.html` |
-| Amiga CD32 | Rev. 3 (“Spellbound”) | 5/1993 | `cd32_rev-3.html` |
-| Amiga CD32 | Rev. 4.1 (“Spellbound”) | 9/1993 | `cd32_rev-4.html` |
+| Amiga 600 (A300) | Rev. 1.0 (“June Bug”) | 9/1991 | `a300_rev-1.0.html` |
+| A1000+ Jr. | Rev. 0 | 2/1992 | `a1000plus_rev-1.html` |
+| Amiga 3000T (A3500) | Rev. 2 | 5/1990 | `a3500_rev-2.html` |
+| Nyx | Rev. 1 | 10/1992 | `nyx_rev-1.html` |
+
+### Expansion cards
+
+| Model | Revision | Date | Status | File |
+|---|---|---|---|---|
+| A500 SCSI Adapter | Rev. 3 | 4/1987 | Pre-production | `a500scsi_rev-3.html` |
+| A2052 2 MB RAM | Rev. 1 | 8/1986 | Pre-production | `a2052_rev-1.html` |
+| A2058 8 MB RAM | Rev. 3 | 12/1987 | Pre-production | `a2058_rev-3.html` |
+| A2065 Ethernet Card | Rev. 3 | 12/1989 | Production | `a2065_rev-3.html` |
+| A2088T Bridgeboard | Rev. 5.0 | 2/1991 | Unreleased | `a2088t_rev-5.html` |
+| A2090 Autoboot Board | Rev. 3 | 2/1989 | Unreleased | `a2090autoboot_rev-3.html` |
+| A2232 Multiport Serial Card | Rev. 5 | 6/1989 | Pre-production | `a2232_rev-5.html` |
+| A2232 Multiport Serial Card | Rev. 6 | 1/1990 | Production | `a2232_rev-6.html` |
+| A2320 Display Enhancer | Rev. 2D/04 | 10/1990 | Production | `a2320_rev-2d04.html` |
+| A2386SX Bridgeboard | Rev. 1 | 1991 | Production | `a2386_rev-1.html` |
+| A3640 CPU Card | Rev. 4 | 4/1993 | Unreleased | `a3640_rev-4.html` |
+| Vanilla Wafer | Rev. 3 | 1991 | Commodore internal | `vanillawafer_rev-3.html` |
 
 ## Features
 
@@ -38,14 +84,17 @@ The interface is available in English and German. See the user guide in [English
 - Pinouts with signal and net names
 - Search for parts, signals and part numbers
 - Assembly variants, such as PAL/NTSC, where a board has them
+- Board status (production, pre-production, prototype, unreleased or Commodore internal) next to the board name
 - Grid, rulers and snapshots as PNG
 
 ## Accuracy
 
 The information was compiled with care but may be incomplete or wrong. This applies in particular to
 the assembly variants, which have not been fully verified yet. On the Amiga 4000T, the part placement had to be
-reconstructed from incomplete data; positions, pin assignments and values may contain errors there. Always check against your own board
-before repairing or modifying it.
+reconstructed from incomplete data; positions, pin assignments and values may contain errors there. Many boards
+were reconstructed from the original layout data; part types and values were added from design data and photos
+where available and may differ from the boards actually built. Pre-production boards and prototypes may also
+differ from the boards you know. Always check against your own board before repairing or modifying it.
 
 Corrections are welcome at [amigapcb@amigapcb.org](mailto:amigapcb@amigapcb.org). Please name the board,
 its revision and the part, and add a photo or another source if you can.
